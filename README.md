@@ -1,4 +1,10 @@
 # 📊 Market-Pulse-2026 | Full Spectrum Intelligence
+
+![C++](https://img.shields.io/badge/C%2B%2B-17-blue?style=flat-square)
+![Status](https://img.shields.io/badge/Market-Live-green?style=flat-square)
+![Context](https://img.shields.io/badge/Data-Bloomberg%20Terminal-red?style=flat-square)
+![Deployment](https://img.shields.io/badge/Platform-Nasdaq%20/WFC-orange?style=flat-square)
+
 > **Strategic C++ Engine for Global Equity, Commodity, and Capital Analysis.**
 
 ## 📈 Live Market Matrix (March 13, 2026)
